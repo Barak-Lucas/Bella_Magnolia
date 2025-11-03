@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\L2_BE\L2_BE.csproj" />
+    <ProjectReference Include="..\L5_DAO\L5_DAO.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>Factura Bella Magnolia</title>
+    <style type="text/css">
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 12pt;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table.border td,
+        table.border th {
+            border: 1px solid #000000;
+            padding: 6px;
+        }
+
+        th {
+            background-color: #f2dede;
+            text-align: left;
+        }
+
+        .centrado {
+            text-align: center;
+        }
+
+        .derecha {
+            text-align: right;
+        }
+
+        .titulo {
+            font-size: 18pt;
+            font-weight: bold;
+        }
+
+        .subtitulo {
+            font-size: 10pt;
+        }
+
+        .espacio {
+            height: 15px;
+        }
+
+        .nota {
+            text-align: center;
+            font-size: 10pt;
+            color: #555555;
+        }
+    </style>
+</head>
+
+<body>
+
+    <table>
+        <tr>
+            <!-- Izquierda (logo se inserta desde código C#) -->
+            <td style="width:25%"></td>
+
+            <!-- Centro -->
+            <td style="width:50%; text-align:center;">
+                <div class="titulo">BELLA MAGNOLIA</div>
+                <div class="subtitulo">Francisco de las Carreras 136, Mar de Ajó, Partido de la Costa</div>
+                <div class="subtitulo">WhatsApp: (11) 5331-2233</div>
+            </td>
+
+            <!-- Derecha -->
+            <td style="width:25%">
+                <table class="border">
+                    <tr>
+                        <td class="centrado"><b>FACTURA</b></td>
+                    </tr>
+                    <tr>
+                        <td class="centrado">N°</td>
+                    </tr>
+                    <tr>
+                        <td class="centrado">@NUMEROFACTURA</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+
+    <div class="espacio"></div>
+
+    <div class="nota">FACTURA NO VÁLIDA COMO COMPROBANTE LEGAL</div>
+
+    <div class="espacio"></div>
+
+    <table class="border">
+        <thead>
+            <tr>
+                <th>Cliente</th>
+                <th>Membresía</th>
+                <th>Válida desde</th>
+                <th>Vence</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>@CLIENTE</td>
+                <td>@MEMB</td>
+                <td>@VALIDA</td>
+                <td>@VENCE</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="espacio"></div>
+
+    <table class="border">
+        <thead>
+            <tr>
+                <th>Concepto</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Se mostrarán los saltos de línea correctamente -->
+            <tr>
+                <td style="height:120px; vertical-align:top;">@DETALLES</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="espacio"></div>
+
+    <table class="border">
+        <thead>
+            <tr>
+                <th colspan="2">Resumen</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><b>Total</b></td>
+                <td class="derecha"><b>@TOTAL</b></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="espacio"></div>
+
+    <div class="nota">¡Gracias por ser miembro!.</div>
+
+</body>
+
+</html>

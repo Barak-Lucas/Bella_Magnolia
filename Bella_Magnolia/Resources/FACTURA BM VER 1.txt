@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Factura - Bella Magnolia</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 40px;
+            background-color: #f7f7f7;
+        }
+
+        .documento {
+            background: white;
+            padding: 30px 40px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            width: 800px;
+            margin: auto;
+            box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table.border th,
+        table.border td {
+            border: 1px solid #bbb;
+            padding: 8px;
+        }
+
+        th {
+            background-color: #ffe4e1;
+            text-align: left;
+        }
+
+        .titulo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .subtitulo {
+            color: #555;
+            font-size: 14px;
+        }
+
+        .factura {
+            border: 2px solid #000;
+            border-radius: 5px;
+            text-align: center;
+            padding: 10px;
+            font-weight: bold;
+        }
+
+        .separador {
+            height: 20px;
+        }
+
+        .detalle {
+            height: 160px;
+            vertical-align: top;
+        }
+
+        .resumen td {
+            font-weight: bold;
+        }
+
+        .resumen td:last-child {
+            text-align: right;
+        }
+
+        .nota {
+            text-align: center;
+            font-size: 13px;
+            color: #666;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="documento">
+        <table>
+            <tr>
+                <!-- Izquierda (vacía o logo futuro) -->
+                <td style="width:25%"></td>
+
+                <!-- Centro -->
+                <td style="width:50%; text-align:center;">
+                    <div class="titulo">BELLA MAGNOLIA</div>
+                    <div class="subtitulo">Francisco de las Carreras 136, Mar de Ajó, Partido de la Costa</div>
+                    <div class="subtitulo">WhatsApp: (11) 5331-2233</div>
+                </td>
+
+                <!-- Derecha -->
+                <td style="width:25%">
+                    <div class="factura">
+                        FACTURA<br>
+                        N° <br>
+                        <span>@NUMEROFACTURA</span>
+                    </div>
+                </td>
+            </tr>
+        </table>
+
+        <div class="separador"></div>
+
+        <div class="nota">FACTURA NO VÁLIDA COMO COMPROBANTE LEGAL</div>
+
+        <div class="separador"></div>
+
+        <table class="border">
+            <thead>
+                <tr>
+                    <th>Cliente</th>
+                    <th>Fecha</th>
+                    <th>Total servicios</th>
+                    <th>Asistencia</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>@CLIENTE</td>
+                    <td>@FECHA</td>
+                    <td>@SERVICIOS</td>
+                    <td>@ASIST</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="separador"></div>
+
+        <table class="border">
+            <thead>
+                <tr>
+                    <th>Detalles</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="detalle">@DETALLES</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="separador"></div>
+
+        <table class="border resumen">
+            <thead>
+                <tr>
+                    <th colspan="2">Resumen</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Subtotal</td>
+                    <td>@SUBTOTAL</td>
+                </tr>
+                <tr>
+                    <td>Método de pago</td>
+                    <td>@MÉTODO</td>
+                </tr>
+                <tr>
+                    <td>Recargo</td>
+                    <td>@RECARGO</td>
+                </tr>
+                <tr>
+                    <td>Descuento</td>
+                    <td>@DESCUENTO</td>
+                </tr>
+                <tr>
+                    <td>Total</td>
+                    <td>@TOTAL</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="nota">Gracias por elegirnos.</div>
+    </div>
+</body>
+
+</html>
